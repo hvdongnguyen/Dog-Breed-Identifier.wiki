@@ -2,7 +2,7 @@
 
 This program can identify dog breeds on images.
 * -- Please put your dog images into "`pet_images`" folder
-* -- There will be a stats summary with assumed that dog file name indicate dog breed to measure how accurate the identifier run. So, if you are lazy to name the file, please ignore the stats summary
+* -- There will be a stats summary assumed that dog file name indicate dog breed to measure how accurate the identifier run. So, if you are lazy to name the file, please ignore the stats summary
 
 
 Execute this command to run:
