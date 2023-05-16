@@ -1,4 +1,4 @@
-# Welcome to the Dog Breed Identifier wiki!
+#Dog Breed Identifier
 
 This program can identify dog breeds on images.
 * -- Please put your dog images into "pet_images" folder
