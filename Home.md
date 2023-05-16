@@ -15,7 +15,7 @@ There are 3 trained models to choose from:
 
 To change learning model, please edit "`get_input_args.py`" and change the '`default`' value of argument '`--arch`'.
 
-If you want to test all 3 models. Please run '`run_models_batch.sh`'. After finish, results will be stored in the .txt file of the according model
+If you want to test all 3 models. Please run '`run_models_batch.sh`' and put photos into `uploaded_images`. After finish, results will be stored in the .txt file of the according model
 
 -- Nguyen Huynh
 
