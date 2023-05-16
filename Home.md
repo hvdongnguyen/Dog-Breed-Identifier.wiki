@@ -1,7 +1,7 @@
 #Dog Breed Identifier
 
 This program can identify dog breeds on images.
-* -- Please put your dog images into "`pet_images`" folder
+* -- Please put your dog images into `pet_images` folder
 * -- There will be a stats summary assumed that dog file name indicate dog breed to measure how accurate the identifier run. If you are lazy to name the file, please ignore the stats summary
 
 You will need the followings to run:
@@ -17,7 +17,7 @@ There are 3 trained models to choose from:
 * - alexnet
 * - resnet
 
-To change learning model, please edit "`get_input_args.py`" and change the '`default`' value of argument '`--arch`'.
+To change learning model, please edit `get_input_args.py` and change the `default` value of argument `--arch`.
 
 If you want to test all 3 models. Please run '`run_models_batch.sh`' and put photos into `uploaded_images`. After finish, results will be stored in the .txt file of the according model
 
