@@ -4,6 +4,10 @@ This program can identify dog breeds on images.
 * -- Please put your dog images into "`pet_images`" folder
 * -- There will be a stats summary assumed that dog file name indicate dog breed to measure how accurate the identifier run. So, if you are lazy to name the file, please ignore the stats summary
 
+You will need the followings to run:
+* Python 3
+* Pillow PIL Fork
+* Pytorch
 
 Execute this command to run:
 `python check_images.py --dir pet_images/`
