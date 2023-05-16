@@ -7,7 +7,7 @@ This program can identify dog breeds on images.
 You will need the followings to run:
 * Python 3
 * Pillow PIL Fork
-* Pytorch
+* Pytorch 0.4 or higher
 
 Execute this command to run:
 `python check_images.py --dir pet_images/`
